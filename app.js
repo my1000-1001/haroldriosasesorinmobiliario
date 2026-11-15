@@ -251,6 +251,13 @@ window.addEventListener("DOMContentLoaded", () => {
             ...Array.from({ length: 4 }, (_, i) => ({ type: "video", src: `assets/terreno-industrial/video-${i + 1}.mp4`, poster: "assets/terreno-industrial/industrial-1.jpg" }))
         ]
     });
+    initGallery({
+        prefix: "res",
+        items: [
+            ...Array.from({ length: 6 }, (_, i) => ({ type: "img", src: `assets/terreno-residencial/residencial-${i + 1}.jpg` })),
+            { type: "video", src: "assets/terreno-residencial/video-1.mp4", poster: "assets/terreno-residencial/residencial-1.jpg" }
+        ]
+    });
 });
 
 // ----------------------------------------------------
