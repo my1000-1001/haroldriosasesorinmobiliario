@@ -17,6 +17,12 @@ const propertiesData = {
         currency: "USD",
         area: 18136,
         name: "Terreno Industrial 18,136m² (ZRE)"
+    },
+    "200000_USD_240_Taller Automotriz 240m²": {
+        price: 200000,
+        currency: "USD",
+        area: 240,
+        name: "Taller Automotriz y Propiedad Comercial 240m² en Pachacútec"
     }
 };
 
@@ -256,6 +262,13 @@ window.addEventListener("DOMContentLoaded", () => {
         items: [
             ...Array.from({ length: 6 }, (_, i) => ({ type: "img", src: `assets/terreno-residencial/residencial-${i + 1}.jpg` })),
             { type: "video", src: "assets/terreno-residencial/video-1.mp4", poster: "assets/terreno-residencial/residencial-1.jpg" }
+        ]
+    });
+    initGallery({
+        prefix: "taller",
+        items: [
+            ...Array.from({ length: 13 }, (_, i) => ({ type: "img", src: `assets/taller-automotriz/automotriz-${i + 1}.jpg` })),
+            { type: "video", src: "assets/taller-automotriz/video-1.mp4", poster: "assets/taller-automotriz/automotriz-1.jpg" }
         ]
     });
 });
